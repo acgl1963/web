@@ -372,6 +372,45 @@
     font-family:"IBM Plex Mono",monospace;font-size:0.73rem;
     color:var(--ink-soft);margin-top:24px;line-height:1.75;max-width:60ch;
   }
+  .entry p.just{text-align:justify;text-align-last:center;hyphens:auto;-webkit-hyphens:auto;}
+  .entry ol.ejes{list-style:none;padding:0;margin:0 auto 18px;max-width:60ch;counter-reset:eje;}
+  .entry ol.ejes li{
+    counter-increment:eje;color:var(--ink-soft);line-height:1.72;
+    text-align:justify;text-align-last:center;hyphens:auto;-webkit-hyphens:auto;
+    padding:10px 0;border-bottom:1px solid var(--line);
+  }
+  .entry ol.ejes li:last-child{border-bottom:none;}
+  .entry ol.ejes li::before{
+    content:counter(eje) ". ";font-family:"IBM Plex Mono",monospace;
+    color:var(--gold-deep);font-weight:500;
+  }
+  .entry .tags{font-family:"IBM Plex Mono",monospace;font-size:0.72rem;color:var(--sea);margin-top:18px;letter-spacing:0.03em;}
+
+  /* ---------- infografía (nota universidad) ---------- */
+  .entry .info{
+    margin:6px auto 26px;max-width:760px;text-align:center;
+    border:1px solid var(--line-strong);background:var(--paper);
+    padding:26px 18px 22px;
+  }
+  .entry .info-head .eyebrow{display:block;margin-bottom:6px;}
+  .entry .info-title{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(1.35rem,4.2vw,1.8rem);line-height:1.15;color:var(--ink);margin:0;}
+  .entry .info-sub{font-size:0.9rem;color:var(--ink-soft);margin:8px auto 20px;max-width:46ch;}
+  .entry .info-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .entry .info-card{background:var(--paper-raised);padding:16px 10px 18px;display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .entry .info-num{font-family:"IBM Plex Mono",monospace;font-size:0.72rem;letter-spacing:0.12em;color:var(--gold-deep);}
+  .entry .info-card svg{width:42px;height:42px;color:var(--sea);}
+  .entry .info-card h4{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:0.92rem;line-height:1.25;margin:0;color:var(--ink);}
+  .entry .info-card p{font-size:0.78rem;line-height:1.5;color:var(--ink-soft);margin:0;}
+  .entry .info-ia{
+    margin:18px auto 0;padding:14px 16px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);
+    font-size:0.88rem;color:var(--ink);line-height:1.6;max-width:62ch;
+  }
+  .entry .info-ia strong{font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--sea);display:block;margin-bottom:4px;}
+  .entry .info-claim{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:clamp(1.05rem,3.4vw,1.3rem);color:var(--ink);margin:18px auto 4px;line-height:1.3;}
+  .entry .info-verbs{font-family:"IBM Plex Mono",monospace;font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold-deep);margin:0 auto;}
+  .entry .info-sign{font-size:0.75rem;color:var(--ink-soft);margin:14px auto 0;}
+  @media (max-width:760px){.entry .info-grid{grid-template-columns:1fr 1fr;}.info-card:last-child{grid-column:1 / -1;}}
+  @media (max-width:380px){.entry .info-grid{grid-template-columns:1fr;}}
 
   /* ===== AJUSTES FINALES ===== */
   .lines{grid-template-columns:repeat(2,1fr);}
@@ -404,8 +443,8 @@
 
   <section class="hero">
     <span class="eyebrow"><span class="sun"></span>Investigador independiente · Cartagena, España</span>
-    <h1>Antonio Carlos<br>González-López</h1>
-    <p class="role">Doctor en Educación e investigador independiente. Creador del paradigma HIH — Hombre Identitario Híbrido / Homo Technicus Globalis — sobre identidad humana y autonomía cognitiva ante la inteligencia artificial generativa.</p>
+    <h1>Dr. Antonio Carlos<br>González-López</h1>
+    <p class="role">Creador del paradigma HIH — Hombre Identitario Híbrido / Homo Technicus Globalis — sobre identidad humana y autonomía cognitiva ante la inteligencia artificial generativa.</p>
     <div class="badges">
       <a class="badge" href="https://orcid.org/0009-0004-4568-3842" target="_blank" rel="noopener"><span class="dot"></span>ORCID 0009-0004-4568-3842</a>
       <a class="badge" href="https://zenodo.org/communities/gonzalez-lopez-ac-hih/" target="_blank" rel="noopener"><span class="dot"></span>Zenodo</a>
@@ -575,6 +614,73 @@
     <span class="eyebrow">Actualidad</span>
     <h2>Notas de trabajo</h2>
     <p class="measure">Comentarios breves sobre novedades que afectan a mis líneas de investigación, escritos desde el paradigma HIH.</p>
+
+    <article class="entry" id="universidad-evoluciona">
+      <span class="date">4 de diciembre de 2026</span>
+      <h3>La universidad no debe desaparecer: debe evolucionar</h3>
+
+      <figure class="info" aria-label="Infografía: cinco ejes para una universidad que evoluciona">
+        <div class="info-head">
+          <span class="eyebrow">Paradigma HIH · Educación superior</span>
+          <p class="info-title">Una universidad que evoluciona</p>
+          <p class="info-sub">Cinco ejes para una universidad más humana, rigurosa y con futuro</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="info-num">01</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="17" r="5"/><circle cx="33" cy="17" r="5"/><path d="M6 38c1-6 5-9 9-9s8 3 9 9M24 38c1-6 5-9 9-9s8 3 9 9"/><path d="M21 7h6"/></svg>
+            <h4>Pensamiento crítico y ciudadanía democrática</h4>
+            <p>Racionalidad, ética y empatía para pensar, argumentar y convivir.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">02</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 12c-5-3-11-3-17-1v26c6-2 12-2 17 1 5-3 11-3 17-1V11c-6-2-12-2-17 1z"/><path d="M24 12v26"/></svg>
+            <h4>Formación pedagógica permanente</h4>
+            <p>La excelencia investigadora no garantiza por sí sola la excelencia docente.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">03</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7v34M14 41h20M10 13h28"/><path d="M10 13l-6 13h12zM38 13l-6 13h12z"/></svg>
+            <h4>Selección transparente del profesorado</h4>
+            <p>Criterios rigurosos que reduzcan los favoritismos y la endogamia académica.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">04</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="6" width="30" height="36" rx="2"/><path d="M15 16l3 3 5-6M15 28l3 3 5-6M27 17h6M27 29h6"/></svg>
+            <h4>Evaluación integral</h4>
+            <p>Expresión oral, escritura, argumentación y razonamiento científico.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-num">05</span>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M30 18l-4 8-8 4 4-8z"/><path d="M24 4v4M24 40v4M4 24h4M40 24h4"/></svg>
+            <h4>Orientación y mentoría</h4>
+            <p>Acompañar el desarrollo intelectual, personal y el aprendizaje cooperativo.</p>
+          </div>
+        </div>
+        <p class="info-ia"><strong>Inteligencia artificial generativa</strong>Una oportunidad para renovar estos procesos, siempre que fortalezca la autonomía intelectual y no sustituya el esfuerzo cognitivo.</p>
+        <p class="info-claim">La universidad no debe desaparecer: debe liderar su transformación.</p>
+        <p class="info-verbs">Enseñar · investigar · cuestionarse · transformarse</p>
+        <p class="info-sign">Dr. Antonio Carlos González-López · antoniocarlosgonzalezlopez.es</p>
+      </figure>
+
+      <p class="just">La transformación de la educación superior exige algo más que incorporar nuevas tecnologías o aumentar la producción investigadora.</p>
+
+      <p class="just">Desde una perspectiva pedagógica y humanista, propongo cinco ejes de reflexión:</p>
+
+      <ol class="ejes">
+        <li>Pensamiento crítico y ciudadanía democrática, fundamentados en la racionalidad, la ética y la empatía.</li>
+        <li>Formación pedagógica permanente, porque la excelencia investigadora no garantiza por sí sola la excelencia docente.</li>
+        <li>Selección transparente del profesorado, con criterios rigurosos que reduzcan los favoritismos y la endogamia académica.</li>
+        <li>Evaluación integral, recuperando la importancia de la expresión oral, la escritura, la argumentación y el razonamiento científico.</li>
+        <li>Orientación y mentoría, acompañando al alumnado en su desarrollo intelectual, personal y en el aprendizaje cooperativo.</li>
+      </ol>
+
+      <p class="just">La inteligencia artificial generativa constituye una oportunidad para renovar estos procesos, siempre que fortalezca la autonomía intelectual y no sustituya el esfuerzo cognitivo.</p>
+
+      <p class="pull">La universidad tiene futuro si conserva su capacidad de enseñar, investigar, cuestionarse y transformarse.</p>
+
+      <p class="tags">#EducaciónSuperior #Universidad #Pedagogía #InteligenciaArtificial #HumanismoDigital</p>
+    </article>
 
     <article class="entry">
       <span class="date">19 de octubre de 2026</span>
