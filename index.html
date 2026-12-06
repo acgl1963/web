@@ -55,7 +55,16 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper)
 nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
 nav a:hover{color:var(--rust)}
-@media (max-width:760px){nav{display:none}}
+@media (max-width:1000px){
+  header{position:relative}
+  .bar{flex-wrap:wrap;justify-content:center;gap:.45rem;padding-top:.7rem;padding-bottom:.7rem}
+  .brand{text-align:center}
+  nav{width:100%}
+  nav ul{flex-wrap:wrap;justify-content:center;gap:.25rem .75rem}
+  nav a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem .35rem}
+}
+a:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Portada */
 .hero{padding:3.5rem 0 4rem;border-top:0}
@@ -139,6 +148,7 @@ footer{border-top:1px solid var(--line);padding:2rem 0;text-align:center;color:v
 footer a{color:var(--muted)}
 :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://antoniocarlosgonzalezlopez.es/","mainEntity":{"@type":"Person","@id":"https://antoniocarlosgonzalezlopez.es/#antonio-carlos-gonzalez-lopez","name":"Antonio Carlos González-López","honorificPrefix":"Dr.","url":"https://antoniocarlosgonzalezlopez.es/","sameAs":["https://orcid.org/0009-0004-4568-3842"]}}</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Ir al contenido</a>
@@ -152,7 +162,7 @@ footer a{color:var(--muted)}
     <nav aria-label="Principal">
       <ul>
         <li><a href="#libros">Mis libros</a></li>
-        <li><a href="/investigacion">Investigación</a></li>
+        <li><a href="/investigacion/">Investigación</a></li>
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#me-mueve">Lo que me mueve</a></li>
         <li><a href="#ideas">Ideas para aprender</a></li>
@@ -168,6 +178,7 @@ footer a{color:var(--muted)}
 <section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div>
+      <span class="eyebrow">Dr. Antonio Carlos González-López</span>
       <h1>Aprender a aprender <em>es mi vida.</em></h1>
       <p>Aprender, enseñar y comprender al ser humano son el hilo que une mi vida y mis libros.</p>
       <a class="btn" href="#libros">Descubre mis libros</a>
@@ -338,7 +349,7 @@ footer a{color:var(--muted)}
       <a class="btn" href="mailto:antoniogonzalez2780@gmail.com?subject=Contacto%20desde%20la%20web">Escríbeme</a>
       <a class="btn ghost" href="https://www.instagram.com/antoniog5772/" target="_blank" rel="noopener">Instagram</a>
       <a class="btn ghost" href="https://amazon.com/author/acgl" target="_blank" rel="noopener">Página de autor en Amazon</a>
-      <a class="btn ghost" href="/investigacion">Web de investigador</a>
+      <a class="btn ghost" href="/investigacion/">Web de investigador</a>
       <a class="btn ghost" href="https://orcid.org/0009-0004-4568-3842" target="_blank" rel="noopener">ORCID</a>
       <a class="btn ghost" href="https://zenodo.org/communities/gonzalez-lopez-ac-hih" target="_blank" rel="noopener">Serie HIH en Zenodo</a>
     </div>
