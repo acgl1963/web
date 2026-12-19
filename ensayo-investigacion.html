@@ -996,4 +996,20 @@ section h2{margin-bottom:14px}
   .nav-inner{justify-content:space-between}
 }
 
+/* Paleta de autor: azul académico, verde y vino. */
+:root, :root[data-theme="light"]{--paper:#f7f9fc;--paper-raised:#ebf1f8;--ink:#152b46;--ink-soft:#42546b;--author-blue:#214a75;--author-green:#245649;--author-wine:#782c48;--author-blue-tint:#eaf1fa;--author-green-tint:#eaf3ee;--author-wine-tint:#f6ecf0;--sea:var(--author-blue);--sea-soft:var(--author-green);--gold:var(--author-wine);--gold-deep:var(--author-wine);--focus:var(--author-blue);--line:color-mix(in srgb,var(--ink) 17%,transparent);--line-strong:color-mix(in srgb,var(--ink) 32%,transparent);}
+:root[data-theme="dark"]{--paper:#121e2c;--paper-raised:#1b2b3c;--ink:#f1f5fb;--ink-soft:#c3cfde;--author-blue:#a9cef6;--author-green:#a6d9c5;--author-wine:#f1b1c8;--author-blue-tint:#182c42;--author-green-tint:#1b322e;--author-wine-tint:#382330;--sea:var(--author-blue);--sea-soft:var(--author-green);--gold:var(--author-wine);--gold-deep:var(--author-wine);--focus:var(--author-blue);--line:color-mix(in srgb,var(--ink) 17%,transparent);--line-strong:color-mix(in srgb,var(--ink) 32%,transparent);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121e2c;--paper-raised:#1b2b3c;--ink:#f1f5fb;--ink-soft:#c3cfde;--author-blue:#a9cef6;--author-green:#a6d9c5;--author-wine:#f1b1c8;--author-blue-tint:#182c42;--author-green-tint:#1b322e;--author-wine-tint:#382330;--sea:var(--author-blue);--sea-soft:var(--author-green);--gold:var(--author-wine);--gold-deep:var(--author-wine);--focus:var(--author-blue);--line:color-mix(in srgb,var(--ink) 17%,transparent);--line-strong:color-mix(in srgb,var(--ink) 32%,transparent);}}
+html{background:var(--paper)}
+:root[data-theme="dark"]{color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+.hero h1,.brand,#investigacion h2{color:var(--author-blue)}
+.trial-path{--path-tone:var(--author-blue);--path-tint:var(--author-blue-tint);background:var(--path-tint);border-top:3px solid var(--path-tone);color:var(--path-tone)}
+.trial-path[href="#libros"]{--path-tone:var(--author-green);--path-tint:var(--author-green-tint)}
+.trial-path[href="/boletin/"]{--path-tone:var(--author-wine);--path-tint:var(--author-wine-tint)}
+.trial-path:hover{border-color:var(--path-tone);color:var(--path-tone)}
+.trial-path:hover span{text-decoration:underline;text-underline-offset:.18em}
+.trial-books h3{color:var(--author-green)}
+#divulgacion .eyebrow,#actualidad .date{color:var(--author-wine)}
+
 </style></body></html>
