@@ -370,6 +370,7 @@ footer::before{content:"";display:block;width:120px;height:7px;margin:0 auto 1.2
       button.addEventListener('click', function () {
         panel.hidden = false;
         button.hidden = true;
+        button.style.display = 'none';
         var script = document.createElement('script');
         script.src = 'https://platform.x.com/widgets.js';
         script.async = true;
