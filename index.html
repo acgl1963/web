@@ -355,6 +355,29 @@ footer::before{content:"";display:block;width:120px;height:7px;margin:0 auto 1.2
       <a class="btn ghost" href="https://orcid.org/0009-0004-4568-3842" target="_blank" rel="noopener">ORCID</a>
       <a class="btn ghost" href="https://zenodo.org/communities/gonzalez-lopez-ac-hih" target="_blank" rel="noopener">Serie HIH en Zenodo</a>
     </div>
+    <div style="max-width:560px;margin:1.75rem auto 0">
+      <h3>Últimas publicaciones en X</h3>
+      <p>Consulta las novedades de mi perfil científico sin salir de la web. Al cargar esta sección, X recibirá datos de navegación.</p>
+      <button type="button" class="btn ghost" id="cargar-publicaciones-x" aria-controls="publicaciones-x" style="font:inherit;cursor:pointer">Cargar publicaciones</button>
+      <div id="publicaciones-x" hidden style="margin-top:1rem">
+        <a class="twitter-timeline" data-height="420" data-dnt="true" href="https://x.com/AntonioCGL2026?ref_src=twsrc%5Etfw">Ver publicaciones de @AntonioCGL2026 en X</a>
+      </div>
+    </div>
+    <script>
+    (function () {
+      var button = document.getElementById('cargar-publicaciones-x');
+      var panel = document.getElementById('publicaciones-x');
+      button.addEventListener('click', function () {
+        panel.hidden = false;
+        button.hidden = true;
+        var script = document.createElement('script');
+        script.src = 'https://platform.x.com/widgets.js';
+        script.async = true;
+        script.charset = 'utf-8';
+        document.body.appendChild(script);
+      }, { once: true });
+    }());
+    </script>
   </div>
 </section>
 
